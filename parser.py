@@ -5,3 +5,4 @@ debug print
 half-done feature
 debug print
 >>>>>>> Stashed changes
+feature A
